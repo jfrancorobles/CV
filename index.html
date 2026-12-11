@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesus Franco-Robles – CV</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #525659; }
+    object { width: 100%; height: 100%; border: 0; display: block; }
+  </style>
+  <script>
+    // En móviles el visor embebido falla: se abre el PDF directamente
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      location.replace("cv.pdf");
+    }
+  </script>
+</head>
+<body>
+  <object data="cv.pdf" type="application/pdf">
+    <p style="color:#fff;font-family:sans-serif;padding:2em">
+      <a style="color:#fff" href="cv.pdf">Download CV (PDF)</a>
+    </p>
+  </object>
+</body>
+</html>
